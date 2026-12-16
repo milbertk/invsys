@@ -1,0 +1,409 @@
+{
+ "source": "Hacienda Costa Rica, FacturaElectronica_V4.4.xsd (UnidadMedidaType), republished 22/04/2026",
+ "units": [
+  {
+   "code": "1",
+   "description": "uno (índice de refracción)"
+  },
+  {
+   "code": "´",
+   "description": "minuto"
+  },
+  {
+   "code": "´´",
+   "description": "segundo"
+  },
+  {
+   "code": "°C",
+   "description": "grado Celsius"
+  },
+  {
+   "code": "1/m",
+   "description": "1 por metro"
+  },
+  {
+   "code": "A",
+   "description": "Ampere"
+  },
+  {
+   "code": "A/m",
+   "description": "ampere por metro"
+  },
+  {
+   "code": "A/m²",
+   "description": "ampere por metro cuadrado"
+  },
+  {
+   "code": "Acv",
+   "description": "Activo Virtual"
+  },
+  {
+   "code": "Al",
+   "description": "Alquiler de uso habitacional"
+  },
+  {
+   "code": "Alc",
+   "description": "Alquiler de uso comercial"
+  },
+  {
+   "code": "B",
+   "description": "bel"
+  },
+  {
+   "code": "Bq",
+   "description": "Becquerel"
+  },
+  {
+   "code": "C",
+   "description": "coulomb"
+  },
+  {
+   "code": "C/kg",
+   "description": "coulomb por kilogramo"
+  },
+  {
+   "code": "C/m²",
+   "description": "coulomb por metro cuadrado"
+  },
+  {
+   "code": "C/m³",
+   "description": "coulomb por metro cúbico"
+  },
+  {
+   "code": "Cc",
+   "description": "Cajuela de café"
+  },
+  {
+   "code": "Cd",
+   "description": "Candela"
+  },
+  {
+   "code": "cd/m²",
+   "description": "candela por metro cuadrado"
+  },
+  {
+   "code": "Cm",
+   "description": "Comisiones"
+  },
+  {
+   "code": "cm",
+   "description": "centímetro"
+  },
+  {
+   "code": "Cu",
+   "description": "cuartillos de café"
+  },
+  {
+   "code": "D",
+   "description": "día"
+  },
+  {
+   "code": "eV",
+   "description": "electronvolt"
+  },
+  {
+   "code": "F",
+   "description": "farad"
+  },
+  {
+   "code": "F/m",
+   "description": "farad por metro"
+  },
+  {
+   "code": "Fa",
+   "description": "fanega de café"
+  },
+  {
+   "code": "G",
+   "description": "Gramo"
+  },
+  {
+   "code": "Gal",
+   "description": "Galón"
+  },
+  {
+   "code": "Gy",
+   "description": "gray"
+  },
+  {
+   "code": "Gy/s",
+   "description": "gray por segundo"
+  },
+  {
+   "code": "h",
+   "description": "hora"
+  },
+  {
+   "code": "H",
+   "description": "henry"
+  },
+  {
+   "code": "H/m",
+   "description": "henry por metro"
+  },
+  {
+   "code": "Hz",
+   "description": "hertz"
+  },
+  {
+   "code": "I",
+   "description": "Intereses"
+  },
+  {
+   "code": "J",
+   "description": "Joule"
+  },
+  {
+   "code": "J/(kg·K)",
+   "description": "joule por kilogramo kelvin"
+  },
+  {
+   "code": "J/(mol·K)",
+   "description": "joule por mol kelvin"
+  },
+  {
+   "code": "J/K",
+   "description": "joule por kelvin"
+  },
+  {
+   "code": "J/kg",
+   "description": "joule por kilogramo"
+  },
+  {
+   "code": "J/m³",
+   "description": "joule por metro cúbico"
+  },
+  {
+   "code": "J/mol",
+   "description": "joule por mol"
+  },
+  {
+   "code": "K",
+   "description": "Kelvin"
+  },
+  {
+   "code": "Kat",
+   "description": "katal"
+  },
+  {
+   "code": "kat/m³",
+   "description": "katal por metro cúbico"
+  },
+  {
+   "code": "Kg",
+   "description": "Kilogramo"
+  },
+  {
+   "code": "kg/m³",
+   "description": "kilogramo por metro cúbico"
+  },
+  {
+   "code": "Km",
+   "description": "Kilometro"
+  },
+  {
+   "code": "Kw",
+   "description": "kilovatios"
+  },
+  {
+   "code": "kWh",
+   "description": "Kilovatios por hora"
+  },
+  {
+   "code": "L",
+   "description": "litro"
+  },
+  {
+   "code": "Lm",
+   "description": "lumen"
+  },
+  {
+   "code": "Ln",
+   "description": "pulgada"
+  },
+  {
+   "code": "Lx",
+   "description": "lux"
+  },
+  {
+   "code": "M",
+   "description": "Metro"
+  },
+  {
+   "code": "m/s",
+   "description": "metro por segundo"
+  },
+  {
+   "code": "m/s²",
+   "description": "metro por segundo cuadrado"
+  },
+  {
+   "code": "m²",
+   "description": "metro cuadrado"
+  },
+  {
+   "code": "m³",
+   "description": "metro cúbico"
+  },
+  {
+   "code": "Min",
+   "description": "minuto"
+  },
+  {
+   "code": "mL",
+   "description": "mililitro"
+  },
+  {
+   "code": "Mm",
+   "description": "Milímetro"
+  },
+  {
+   "code": "Mol",
+   "description": "Mol"
+  },
+  {
+   "code": "mol/m³",
+   "description": "mol por metro cúbico"
+  },
+  {
+   "code": "N",
+   "description": "newton"
+  },
+  {
+   "code": "N/m",
+   "description": "newton por metro"
+  },
+  {
+   "code": "N·m",
+   "description": "newton metro"
+  },
+  {
+   "code": "Np",
+   "description": "neper"
+  },
+  {
+   "code": "º",
+   "description": "grado"
+  },
+  {
+   "code": "Os",
+   "description": "Otro tipo de servicio"
+  },
+  {
+   "code": "Otros",
+   "description": "Se debe indicar la descripción de la medida a utilizar"
+  },
+  {
+   "code": "Oz",
+   "description": "Onzas"
+  },
+  {
+   "code": "Pa",
+   "description": "pascal"
+  },
+  {
+   "code": "Pa·s",
+   "description": "pascal segundo"
+  },
+  {
+   "code": "Qq",
+   "description": "Quintal"
+  },
+  {
+   "code": "Rad",
+   "description": "radián"
+  },
+  {
+   "code": "rad/s",
+   "description": "radián por segundo"
+  },
+  {
+   "code": "rad/s²",
+   "description": "radián por segundo cuadrado"
+  },
+  {
+   "code": "S",
+   "description": "Segundo"
+  },
+  {
+   "code": "s",
+   "description": "siemens"
+  },
+  {
+   "code": "Sp",
+   "description": "Servicios Profesionales"
+  },
+  {
+   "code": "Spe",
+   "description": "Servicios personales"
+  },
+  {
+   "code": "Sr",
+   "description": "estereorradián"
+  },
+  {
+   "code": "St",
+   "description": "Servicios técnicos"
+  },
+  {
+   "code": "Sv",
+   "description": "sievert"
+  },
+  {
+   "code": "t",
+   "description": "tesla"
+  },
+  {
+   "code": "T",
+   "description": "tonelada"
+  },
+  {
+   "code": "U",
+   "description": "unidad de masa atómica unificada"
+  },
+  {
+   "code": "Ua",
+   "description": "unidad astronómica"
+  },
+  {
+   "code": "Unid",
+   "description": "Unidad"
+  },
+  {
+   "code": "V",
+   "description": "volt"
+  },
+  {
+   "code": "V/m",
+   "description": "volt por metro"
+  },
+  {
+   "code": "W",
+   "description": "Watt"
+  },
+  {
+   "code": "W/(m·K)",
+   "description": "watt por metro kevin"
+  },
+  {
+   "code": "W/(m²·sr)",
+   "description": "watt por metro cuadrado estereorradián"
+  },
+  {
+   "code": "W/m²",
+   "description": "watt por metro cuadrado"
+  },
+  {
+   "code": "W/sr",
+   "description": "watt por estereorradián"
+  },
+  {
+   "code": "Wb",
+   "description": "weber"
+  },
+  {
+   "code": "Ω",
+   "description": "ohm"
+  }
+ ]
+}

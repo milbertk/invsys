@@ -1,0 +1,13 @@
+{
+  "host": "localhost",
+  "port": "5432",
+  "user": "YOUR_USERSAK_USER",
+  "pass": "YOUR_USERSAK_PASSWORD",
+  "database": "usersAK",
+
+  "invsyshost": "localhost",
+  "invsysport": "5432",
+  "invsysuser": "invsys_app",
+  "invsyspass": "YOUR_INVSYS_PASSWORD",
+  "invsysdatabase": "invsys"
+}

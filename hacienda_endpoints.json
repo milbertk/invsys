@@ -1,0 +1,13 @@
+{
+  "_comment": "Hacienda API addresses (invsys #7). Not secret: keep this file in git. Each company chooses SANDBOX or PRODUCTION in Company configuration. Edit only if Hacienda changes an address, then restart invsys. Test the login: devtools/hacienda-token-test.sh sandbox",
+  "sandbox": {
+    "tokenUrl": "https://idp.comprobanteselectronicos.go.cr/auth/realms/rut-stag/protocol/openid-connect/token",
+    "clientId": "api-stag",
+    "receptionUrl": "https://api-sandbox.comprobanteselectronicos.go.cr/recepcion/v1/"
+  },
+  "production": {
+    "tokenUrl": "https://idp.comprobanteselectronicos.go.cr/auth/realms/rut/protocol/openid-connect/token",
+    "clientId": "api-prod",
+    "receptionUrl": "https://api.comprobanteselectronicos.go.cr/recepcion/v1/"
+  }
+}

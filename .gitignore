@@ -1,0 +1,23 @@
+# Build outputs
+/main
+/invsys
+*.exe
+
+# Local secrets — never commit
+.env
+connection.json
+databaseConnection.json
+*firebase-adminsdk*.json
+*-adminsdk-*.json
+*.pem
+*.key
+
+# Hacienda certificates — never commit (they are saved encrypted in the database)
+*.p12
+*.pfx
+
+# Local backups made by the AI assistant (they can contain old secrets/code)
+.ai_backups/
+
+# Production CORS list of this server
+cors_allowed_origins.txt
